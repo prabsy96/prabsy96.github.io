@@ -24,7 +24,7 @@ const {
 } = Astro.props;
 const fullTitle =
   title === 'Home'
-    ? 'Prabhu Vellaisamy | NVIDIA Silicon CoDesign Engineer & CMU PhD'
+    ? 'Prabhu Vellaisamy | NVIDIA Senior Architect & CMU PhD'
     : `${title} | Prabhu Vellaisamy`;
 const base = import.meta.env.BASE_URL;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
@@ -59,11 +59,10 @@ const structuredData = {
       image: personImageUrl.toString(),
       email: 'pvellais@andrew.cmu.edu',
       jobTitle: [
-        'Silicon CoDesign Engineer',
-        'PhD Candidate in Electrical and Computer Engineering',
+        'Senior Architect',
       ],
       description:
-        'Silicon CoDesign Engineer at NVIDIA and PhD candidate at Carnegie Mellon University researching LLM inference optimization, deep learning accelerators, neuromorphic computing, and unary arithmetic.',
+        'Senior Architect at NVIDIA and CMU PhD researching LLM inference optimization, deep learning accelerators, neuromorphic computing, and unary arithmetic.',
       worksFor: {
         '@type': 'Organization',
         name: 'NVIDIA',

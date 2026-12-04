@@ -25,9 +25,8 @@ export const publications: PublicationEntry[] = [
     summary:
       'This paper decomposes GPU energy for LLM inference into request-level and token-level costs across H100 and H200 platforms, showing how batching, context length, output length, and model architecture affect energy efficiency.',
     keywords: ['LLM inference', 'GPU energy', 'IISWC 2026', 'workload characterization'],
-    externalUrl: 'https://arxiv.org/abs/2608.28044',
-    externalLabel: 'arXiv:2608.28044',
-    badge: 'Accepted',
+    externalUrl: 'https://doi.org/10.1109/IISWC71020.2026.00027',
+    externalLabel: 'DOI',
   },
   {
     slug: 'taxbreak-ispass-2026',
@@ -186,6 +185,19 @@ export const publications: PublicationEntry[] = [
     keywords: ['TNN7', 'neuromorphic design', 'ISVLSI 2022'],
     externalUrl: 'https://arxiv.org/abs/2205.07410',
     externalLabel: 'arXiv:2205.07410',
+  },
+  {
+    slug: 'splice-core-arxiv-2026',
+    title: 'Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators',
+    authors: 'P. Vellaisamy, H.-F. Hung, A. Kim, S. Blanton, J.P. Shen',
+    venue: 'arXiv preprint, November 2026',
+    year: 2026,
+    category: 'preprint',
+    summary: 'Splice-Core combines direct low-order activation computation with temporal-unary accumulation of high-order bits for energy-efficient GEMM.',
+    keywords: ['GEMM', 'unary computing', 'AI accelerators'],
+    externalUrl: 'https://arxiv.org/abs/2611.25617',
+    externalLabel: 'arXiv:2611.25617',
+    badge: 'Preprint',
   },
   {
     slug: 'neutnns-arxiv-2026',
